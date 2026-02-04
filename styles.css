@@ -1,0 +1,72 @@
+html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #000;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  }
+  
+  canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+  }
+  
+  /* Play button overlay */
+  .playBtn{
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 30;
+    padding: 14px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(0,0,0,0.55);
+    color: white;
+    font-weight: 900;
+    font-size: 16px;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+  }
+  .playBtn.hidden{ display:none; }
+  
+  /* HUD */
+  .hud{
+    position: fixed;
+    left: 14px;
+    top: 14px;
+    z-index: 20;
+    display: flex;
+    gap: 14px;
+    padding: 10px 12px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.16);
+    background: rgba(0,0,0,0.45);
+    color: rgba(255,255,255,0.92);
+    font-weight: 800;
+    backdrop-filter: blur(6px);
+  }
+  
+  /* Music toggle */
+  .musicBtn{
+    position: fixed;
+    right: 14px;
+    top: 14px;
+    z-index: 20;
+    padding: 10px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.18);
+    background: rgba(0,0,0,0.55);
+    color: white;
+    font-weight: 900;
+    cursor: pointer;
+    backdrop-filter: blur(6px);
+  }
+  
+  /* Green highlight when music is playing (matches active word vibe) */
+  .musicBtn.on{
+    border: 2px solid rgba(34,197,94,0.65);
+    box-shadow: 0 0 18px rgba(34,197,94,0.25);
+  }
+  

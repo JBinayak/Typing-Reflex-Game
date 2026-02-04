@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cyber Typing Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="c"></canvas>
+
+  <!-- Play overlay -->
+  <button id="playBtn" class="playBtn">Play</button>
+
+  <!-- HUD -->
+  <div class="hud">
+    <div>Score: <span id="score">0</span></div>
+  </div>
+
+  <!-- Music button -->
+  <button id="musicBtn" class="musicBtn" aria-label="Toggle music">Music</button>
+
+  <!-- Local music -->
+  <audio id="music" src="mc_music.mp3" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
